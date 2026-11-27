@@ -1,2 +1,5 @@
 # nova-deck
-Lightweight Rust utilities and helpers (nova-deck)
+
+Lightweight `Rust` utilities maintained by @indigoshardxo.
+
+- Focus: Enjoying type systems, property-based testing, and deterministic builds.
